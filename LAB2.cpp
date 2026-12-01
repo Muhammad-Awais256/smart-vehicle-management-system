@@ -184,17 +184,15 @@ int main() {
         case 6:
             parking.showHistory();
             break;
-
         case 0:
             cout << "Exiting System...\n";
             break;
-
         default:
             cout << "Invalid choice!\n";
         }
 
     } while (choice != 0);
 
-    return 0;
+    return 0; .
 }
 
